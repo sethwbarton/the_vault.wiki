@@ -1,14 +1,29 @@
 https://www.lucidchart.com/invitations/accept/67b8c891-303b-4ee3-8fe6-8c77b603f83d
 
 <h2>Roles:</h2>
-
-
 Chief Architect (Isaac Rae):
+<ul>
+<li></li>
+</ul>
 
 Project Manager (Trevor Tanner):
+<ul>
+<li></li>
+</ul>
 
 QA (Austen Arts):
+<ul>
+<li></li>
+</ul>
 
 UI Master (Seth Barton):
+<ul>
+<li></li>
+</ul>
 
 Idea Maker (John McPhie):
+<ul>
+<li>Responsible for developing new ideas for widgets</li>
+<li>Responsible for acquiring the specification needed in order to bring new widgets into production.</li>
+<li>Works closely with Chief Architect and Project Manager
+</ul>
