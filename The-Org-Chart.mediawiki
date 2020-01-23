@@ -24,6 +24,6 @@ UI Master (Seth Barton):
 Idea Maker (John McPhie):
 <ul>
 <li>Responsible for developing new ideas for widgets</li>
-<li>Responsible for acquiring the specification needed in order to bring new widgets into production.</li>
+<li>Responsible for acquiring the specification details needed to bring new widgets into production.</li>
 <li>Works closely with Chief Architect and Project Manager
 </ul>
