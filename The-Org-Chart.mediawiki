@@ -1,6 +1,8 @@
 https://www.lucidchart.com/invitations/accept/67b8c891-303b-4ee3-8fe6-8c77b603f83d
 
-Roles:
+<h2>Roles:</h2>
+
+
 Chief Architect (Isaac Rae):
 
 Project Manager (Trevor Tanner):
