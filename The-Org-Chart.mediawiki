@@ -8,7 +8,10 @@ Chief Architect (Isaac Rae):
 
 Project Manager (Trevor Tanner):
 <ul>
-<li></li>
+<li>Responsible for Managing Project Deadlines and Deliverables</li>
+<li>Manages Weekly Status Updates
+<li>Organizes team meetings
+<li>Works with UI and Idea people
 </ul>
 
 QA (Austen Arts):
