@@ -21,7 +21,8 @@ QA (Austen Arts):
 
 UI Master (Seth Barton):
 <ul>
-<li></li>
+<li>Responsible for the User Interface design and planning of the front-end application.</li>
+<li>Responsible for implementing the UI design into the application</li>
 </ul>
 
 Idea Maker (John McPhie):
