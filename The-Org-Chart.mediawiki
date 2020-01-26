@@ -3,7 +3,7 @@ https://www.lucidchart.com/invitations/accept/67b8c891-303b-4ee3-8fe6-8c77b603f8
 <h2>Roles:</h2>
 Chief Architect (Isaac Rae):
 <ul>
-<li>Responsible for final decisions on code architecture, as well as taking point on designing it
+<li>Responsible for final decisions on code architecture, as well as taking point on designing it</li>
 <li>Assist in general coding on the entirety of the project
 <li>Maintain direct communication with Project Manager to ensure proper development
 </ul>
