@@ -18,7 +18,7 @@ Project Manager (Trevor Tanner):
 
 QA (Austen Arts):
 <ul>
-<li></li>
+<li>Ensure that all code is functional with no bugs before the code enters production</li>
 </ul>
 
 UI Master (Seth Barton):
