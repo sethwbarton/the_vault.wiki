@@ -4,3 +4,6 @@ https://drive.google.com/file/d/19tjcUDtudPI5WiABRk0pWI_VUBnw8wUD/view?usp=shari
 
 Weekly Status Report 2 1 2020
 https://docs.google.com/document/d/1FCQifcnIr_OP4h-aO4PpCxBsUR6p9FrSZmv2AYffiiI/edit?usp=sharing
+
+Weekly Status Report 2 8 2020
+https://drive.google.com/file/d/1MNxFehBFVj4_iWA9iPxEfqTUduI_nZvl/view?usp=sharing
