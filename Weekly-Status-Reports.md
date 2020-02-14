@@ -7,3 +7,6 @@ https://docs.google.com/document/d/1FCQifcnIr_OP4h-aO4PpCxBsUR6p9FrSZmv2AYffiiI/
 
 Weekly Status Report 2 8 2020
 https://drive.google.com/file/d/1MNxFehBFVj4_iWA9iPxEfqTUduI_nZvl/view?usp=sharing
+
+Weekly Status Report 2 15 2020
+https://drive.google.com/file/d/1eSdpMGLmeXCRF8b4h3ll_D6g1joFgKLi/view?usp=sharing
